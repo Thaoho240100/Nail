@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blossom Nails & Spa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #f8c8dc;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            color: #872657;
+        }
+        section {
+            padding: 20px;
+        }
+        .cta {
+            background-color: #ffe6f0;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        .cta a {
+            text-decoration: none;
+            background-color: #ff6fa4;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        .form-section {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        form input, form select {
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            background-color: #ff6fa4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Blossom Nails & Spa</h1>
+    <p>Welcome to our cozy nail haven in West Valley City, Utah!</p>
+</header>
+
+<section>
+    <h2>🌸 20% OFF your first visit!</h2>
+    <p>Book now to pamper yourself with our gentle nail care and spa services.</p>
+
+    <div class="cta">
+        <a href="#booking">Book an Appointment</a>
+    </div>
+</section>
+
+<section class="form-section" id="booking">
+    <h2>Book Your Appointment</h2>
+    <form action="#" method="POST">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="service">Service</label>
+        <select id="service" name="service" required>
+            <option value="">-- Select Service --</option>
+            <option value="gel">Gel Manicure</option>
+            <option value="dip">Dip Powder</option>
+            <option value="pedicure">Classic Pedicure</option>
+        </select>
+
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" name="date" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+</body>
+</html>
